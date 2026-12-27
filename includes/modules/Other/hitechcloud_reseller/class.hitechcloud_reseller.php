@@ -15,7 +15,7 @@ require_once __DIR__ . '/bootstrap.php';
 #[\AllowDynamicProperties]
 class hitechcloud_reseller extends OtherModule
 {
-    protected $version = '0.1.0';
+    protected $version = '0.1.1';
 
     protected $modname = 'HiTechCloud Reseller';
 
