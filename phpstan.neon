@@ -1,0 +1,9 @@
+parameters:
+    level: 6
+    paths:
+        - includes/modules/Other/hitechcloud_reseller
+    excludePaths:
+        - includes/modules/Other/hitechcloud_reseller/vendor
+    bootstrapFiles:
+        - stubs/hostbill.php
+    treatPhpDocTypesAsCertain: false
