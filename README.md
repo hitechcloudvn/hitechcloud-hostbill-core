@@ -1,12 +1,18 @@
-# HiTechCloud Reseller core for HostBill
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud Reseller Core for HostBill: The HostBill plugin behind every HiTechCloud reseller module"></p>
 
-[Tiếng Việt](README.vi.md)
+# HiTechCloud Reseller Core for HostBill
 
-HostBill plugin `hitechcloud_reseller` (Other module). It is the shared base of every HiTechCloud
-reseller module for HostBill: it holds your HiTechCloud credentials, talks to the public **User
-API** of my.hitechcloud.vn through the official PHP SDK
-([hitechcloud-sdk](https://github.com/hitechcloudvn/hitechcloud-sdk)), imports products with your
-markup and keeps HostBill in step with the upstream services from the HostBill cron.
+**English** · [Tiếng Việt](README.vi.md)
+
+HostBill plugin `hitechcloud_reseller` (Other module). It stores your HiTechCloud credentials, calls the public User API of [my.hitechcloud.vn](https://my.hitechcloud.vn) through the official PHP SDK [hitechcloud-sdk](https://github.com/hitechcloudvn/hitechcloud-sdk), imports products with your markup and follows the HostBill cron to keep accounts in step. Install it before any HiTechCloud Hosting or Domain module.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-hostbill-core-en.pptx), [PDF](docs/presentation/hitechcloud-hostbill-core-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the core plugin provides: Encrypted credentials; Product import; Cron sync; API log; Production or OTE; Status map"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Activate → Connect → Import → Cron"></p>
 
 ## Features
 
@@ -38,6 +44,21 @@ markup and keeps HostBill in step with the upstream services from the HostBill c
    token as password (empty password = token stored in this plugin).
 5. **Import** tab: pick upstream products, a category and the module.
 
+## Modules that use this core
+
+| Repository | Module | Group |
+|---|---|---|
+| [hitechcloud-hostbill-cloud-server](https://github.com/hitechcloudvn/hitechcloud-hostbill-cloud-server) | Hosting `hitechcloud_cloudserver` | Cloud Server / VPS |
+| [hitechcloud-hostbill-dedicated](https://github.com/hitechcloudvn/hitechcloud-hostbill-dedicated) | Hosting `hitechcloud_dedicated` | Dedicated servers and colocation |
+| [hitechcloud-hostbill-gpu](https://github.com/hitechcloudvn/hitechcloud-hostbill-gpu) | Hosting `hitechcloud_gpu` | Cloud GPU |
+| [hitechcloud-hostbill-storage](https://github.com/hitechcloudvn/hitechcloud-hostbill-storage) | Hosting `hitechcloud_storage` | Cloud storage (S3, vStorage, NAS) |
+| [hitechcloud-hostbill-hosting-email](https://github.com/hitechcloudvn/hitechcloud-hostbill-hosting-email) | Hosting `hitechcloud_hostingemail` | Hosting and email |
+| [hitechcloud-hostbill-ssl](https://github.com/hitechcloudvn/hitechcloud-hostbill-ssl) | Hosting `hitechcloud_ssl` | SSL/TLS certificates |
+| [hitechcloud-hostbill-dns](https://github.com/hitechcloudvn/hitechcloud-hostbill-dns) | Hosting `hitechcloud_dns` | Managed DNS |
+| [hitechcloud-hostbill-licenses](https://github.com/hitechcloudvn/hitechcloud-hostbill-licenses) | Hosting `hitechcloud_licenses` | Software licenses |
+| [hitechcloud-hostbill-services](https://github.com/hitechcloudvn/hitechcloud-hostbill-services) | Hosting `hitechcloud_services` | Any other orderable product |
+| [hitechcloud-hostbill-domains](https://github.com/hitechcloudvn/hitechcloud-hostbill-domains) | Domain `hitechcloud_domains` | Domains |
+
 ## Known limits of v0.1.0
 
 1. Product import writes the three HostBill product tables directly (`hb_products`,
@@ -59,3 +80,7 @@ Tests use HostBill stand-ins (`stubs/hostbill.php`), SQLite and a mocked HTTP ha
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
