@@ -1,12 +1,18 @@
-# HiTechCloud Reseller core cho HostBill
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Reseller Core cho HostBill: Plugin HostBill đứng sau mọi module đại lý HiTechCloud"></p>
 
-[English](README.md)
+# HiTechCloud Reseller Core cho HostBill
 
-Plugin HostBill `hitechcloud_reseller` (Other module), nền chung của mọi module đại lý HiTechCloud
-cho HostBill: giữ thông tin đăng nhập HiTechCloud, gọi **User API** công khai của
-my.hitechcloud.vn qua SDK PHP chính thức
-([hitechcloud-sdk](https://github.com/hitechcloudvn/hitechcloud-sdk)), nhập sản phẩm theo markup và
-đồng bộ HostBill với dịch vụ upstream qua cron của HostBill.
+[English](README.md) · **Tiếng Việt**
+
+Plugin HostBill `hitechcloud_reseller` (Other module). Plugin lưu thông tin đăng nhập HiTechCloud, gọi User API công khai của [my.hitechcloud.vn](https://my.hitechcloud.vn) qua SDK PHP chính thức [hitechcloud-sdk](https://github.com/hitechcloudvn/hitechcloud-sdk), nhập sản phẩm theo markup và chạy theo cron HostBill để giữ tài khoản khớp với dịch vụ. Cài plugin này trước mọi module Hosting hoặc Domain của HiTechCloud.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-hostbill-core-vi.pptx), [PDF](docs/presentation/hitechcloud-hostbill-core-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Plugin lõi cung cấp những gì: Đăng nhập được mã hoá; Nhập sản phẩm; Đồng bộ cron; Nhật ký API; Production hoặc OTE; Ánh xạ trạng thái"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Kích hoạt → Kết nối → Nhập sản phẩm → Cron"></p>
 
 ## Chức năng
 
@@ -38,6 +44,21 @@ my.hitechcloud.vn qua SDK PHP chính thức
    token (để trống = dùng token lưu trong plugin này).
 5. Tab **Import**: chọn sản phẩm upstream, danh mục và module.
 
+## Các module dùng lõi này
+
+| Repo | Module | Nhóm |
+|---|---|---|
+| [hitechcloud-hostbill-cloud-server](https://github.com/hitechcloudvn/hitechcloud-hostbill-cloud-server) | Hosting `hitechcloud_cloudserver` | Cloud Server / VPS |
+| [hitechcloud-hostbill-dedicated](https://github.com/hitechcloudvn/hitechcloud-hostbill-dedicated) | Hosting `hitechcloud_dedicated` | Máy chủ vật lý và thuê chỗ đặt |
+| [hitechcloud-hostbill-gpu](https://github.com/hitechcloudvn/hitechcloud-hostbill-gpu) | Hosting `hitechcloud_gpu` | Cloud GPU |
+| [hitechcloud-hostbill-storage](https://github.com/hitechcloudvn/hitechcloud-hostbill-storage) | Hosting `hitechcloud_storage` | Lưu trữ đám mây (S3, vStorage, NAS) |
+| [hitechcloud-hostbill-hosting-email](https://github.com/hitechcloudvn/hitechcloud-hostbill-hosting-email) | Hosting `hitechcloud_hostingemail` | Hosting và email |
+| [hitechcloud-hostbill-ssl](https://github.com/hitechcloudvn/hitechcloud-hostbill-ssl) | Hosting `hitechcloud_ssl` | Chứng chỉ SSL/TLS |
+| [hitechcloud-hostbill-dns](https://github.com/hitechcloudvn/hitechcloud-hostbill-dns) | Hosting `hitechcloud_dns` | DNS quản lý |
+| [hitechcloud-hostbill-licenses](https://github.com/hitechcloudvn/hitechcloud-hostbill-licenses) | Hosting `hitechcloud_licenses` | Bản quyền phần mềm |
+| [hitechcloud-hostbill-services](https://github.com/hitechcloudvn/hitechcloud-hostbill-services) | Hosting `hitechcloud_services` | Mọi sản phẩm đặt được khác |
+| [hitechcloud-hostbill-domains](https://github.com/hitechcloudvn/hitechcloud-hostbill-domains) | Domain `hitechcloud_domains` | Tên miền |
+
 ## Giới hạn của v0.1.0
 
 1. Nhập sản phẩm ghi thẳng vào ba bảng sản phẩm của HostBill (`hb_products`, `hb_common`,
@@ -59,3 +80,7 @@ Test dùng lớp thay thế HostBill (`stubs/hostbill.php`), SQLite và HTTP han
 ## Giấy phép
 
 MIT, xem [LICENSE](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
